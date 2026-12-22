@@ -52,12 +52,6 @@ Wokwi üzerinde **STM32 NUCLEO-C031C6** kartıyla potansiyometreden okunan analo
 ### UART Yakın Plan (`0x50 'P'`, `'r'`, `'o'`)
 ![UART Yakın Plan](<Ekran görüntüsü 2026-12-22 095543.png>)
 
-### Çalışan Simülasyon (`180°` ve Seri Monitör)
-![Çalışan Simülasyon](calisan-simulasyon-180.png)
-
-### UART Yakın Plan (`0x50 'P'`, `'r'`, `'o'`)
-![UART Yakın Plan](uart-detay-P.png)
-
 ## Dosyalar
 
 - `sketch.ino`: Ana kontrol yazılımı
