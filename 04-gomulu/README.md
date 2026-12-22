@@ -46,9 +46,11 @@ Wokwi üzerinde **STM32 NUCLEO-C031C6** kartıyla potansiyometreden okunan analo
 - `103,01 – 103,13 ms`: `1` (`HIGH`) — Stop biti ve sonraki `'r'` karakteri öncesi kısa boşta bekleme
 
 ## Ekran Görüntüleri
+### Çalışan Simülasyon (`180°` ve Seri Monitör)
+![Çalışan Simülasyon](<Ekran görüntüsü 2026-12-22 100232.png>)
 
-### Devre Şeması
-![Devre Şeması](devre-semasi.png)
+### UART Yakın Plan (`0x50 'P'`, `'r'`, `'o'`)
+![UART Yakın Plan](<Ekran görüntüsü 2026-12-22 095543.png>)
 
 ### Çalışan Simülasyon (`180°` ve Seri Monitör)
 ![Çalışan Simülasyon](calisan-simulasyon-180.png)
