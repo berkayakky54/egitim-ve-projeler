@@ -1,2 +1,0 @@
-Servo
-LiquidCrystal I2C
